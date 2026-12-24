@@ -35,7 +35,7 @@ configuration = seerr.Configuration(
 with seerr.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = seerr.PublicApi(api_client)
-    check_update_available = false # bool | If false, updateAvailable and commitsBehind will be omitted from the response. Defaults to the versionCheck setting. (optional)
+    check_update_available = False # bool | If false, updateAvailable and commitsBehind will be omitted from the response. Defaults to the versionCheck setting. (optional)
 
     try:
         # Get Seerr status

@@ -230,7 +230,7 @@ with seerr.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = seerr.MediaApi(api_client)
     media_id = '1' # str | Media ID
-    is4k = false # bool | Whether to remove from 4K service instance (true) or regular service instance (false) (optional)
+    is4k = False # bool | Whether to remove from 4K service instance (true) or regular service instance (false) (optional)
 
     try:
         # Delete media file

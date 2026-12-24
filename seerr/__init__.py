@@ -45,6 +45,13 @@ __all__ = [
     "ApiKeyError",
     "ApiAttributeError",
     "ApiException",
+    "BadRequestException",
+    "NotFoundException",
+    "UnauthorizedException",
+    "ForbiddenException",
+    "ServiceException",
+    "ConflictException",
+    "UnprocessableEntityException",
     "Blocklist",
     "Cast",
     "Certification",
@@ -270,6 +277,13 @@ from seerr.exceptions import ApiValueError as ApiValueError
 from seerr.exceptions import ApiKeyError as ApiKeyError
 from seerr.exceptions import ApiAttributeError as ApiAttributeError
 from seerr.exceptions import ApiException as ApiException
+from seerr.exceptions import BadRequestException as BadRequestException
+from seerr.exceptions import NotFoundException as NotFoundException
+from seerr.exceptions import UnauthorizedException as UnauthorizedException
+from seerr.exceptions import ForbiddenException as ForbiddenException
+from seerr.exceptions import ServiceException as ServiceException
+from seerr.exceptions import ConflictException as ConflictException
+from seerr.exceptions import UnprocessableEntityException as UnprocessableEntityException
 
 # import models into sdk package
 from seerr.models.blocklist import Blocklist as Blocklist
